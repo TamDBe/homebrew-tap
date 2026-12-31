@@ -2,8 +2,8 @@
 # checksum and writes dist/altspaces.rb, which goes in the tap repository
 # (homebrew-tap, next to this one on GitHub) as Casks/altspaces.rb.
 cask "altspaces" do
-  version "0.1.5"
-  sha256 "548878a34f0e8635c91d6f493a7300d3ac76de8a3b0a6426d81efe971dc06e9f"
+  version "0.1.6"
+  sha256 "ae7534411884aa40084c67b5bc5b353d8813779a5d3f62baca82d71ac04c50ef"
 
   url "https://github.com/TamDBe/AltSpaces/releases/download/v#{version}/AltSpaces-#{version}.dmg"
   name "AltSpaces"
